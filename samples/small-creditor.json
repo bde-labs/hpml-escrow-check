@@ -1,0 +1,11 @@
+{
+  "apr": "8.000",
+  "apor": "6.000",
+  "lien": "first",
+  "amount": "250000.00",
+  "conforming_limit": "800000.00",
+  "rate_set_date": "2026-08-03",
+  "consummation_date": "2026-08-24",
+  "creditor": {"small_creditor": {"assets": "2785000000", "first_liens_sold_prev_year": 2001, "rural_or_underserved_prev_year": true, "maintains_own_escrow": false}},
+  "stated": {"hpml": true, "escrow_required": false, "escrow_established": false}
+}
