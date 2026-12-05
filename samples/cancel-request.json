@@ -1,0 +1,11 @@
+{
+  "apr": "7.600",
+  "apor": "6.000",
+  "lien": "first",
+  "amount": "200000.00",
+  "conforming_limit": "766550.00",
+  "rate_set_date": "2024-02-12",
+  "consummation_date": "2024-02-29",
+  "condo_master_policy": true,
+  "stated": {"hpml": true, "escrow_required": true, "escrow_established": true, "escrow_cancel_earliest": "2029-03-01", "escrow_cancel_request_date": "2029-02-28", "unpaid_principal": "160000.00", "original_value": "200000.00", "delinquent": true}
+}

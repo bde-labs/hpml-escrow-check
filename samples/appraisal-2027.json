@@ -1,0 +1,10 @@
+{
+  "apr": "9.500",
+  "apor": "6.000",
+  "lien": "subordinate",
+  "amount": "40000.00",
+  "conforming_limit": "800000.00",
+  "rate_set_date": "2027-01-04",
+  "consummation_date": "2027-01-15",
+  "stated": {"hpml": true, "appraisal_required": true}
+}
