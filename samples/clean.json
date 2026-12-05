@@ -1,0 +1,10 @@
+{
+  "apr": "7.625",
+  "apor": "6.000",
+  "lien": "first",
+  "amount": "400000.00",
+  "conforming_limit": "800000.00",
+  "rate_set_date": "2026-03-02",
+  "consummation_date": "2026-03-16",
+  "stated": {"hpml": true, "escrow_required": true, "escrow_established": true, "appraisal_required": true}
+}
